@@ -1,0 +1,5 @@
+scenario_id,waveform,cp_mode,speed_kmh,qam_order,P,tau_max_us,EbN0_dB,BER,Nbits,Nerrors,CI95_low,CI95_high,runtime_s,spectral_efficiency,complexity_ops_per_symbol,energy_per_bit_J
+S9,OFDM,NA,120,4,9,2.51,NaN,NaN,NaN,NaN,NaN,NaN,0,NaN,60,3e-11
+S9,SC,NA,120,4,9,2.51,NaN,NaN,NaN,NaN,NaN,NaN,0,NaN,180,9e-11
+S9,OTFS-MP,NA,120,4,9,2.51,NaN,NaN,NaN,NaN,NaN,NaN,0,NaN,2160,1.08e-09
+S9,OTFS-LMMSE,NA,120,4,9,2.51,NaN,NaN,NaN,NaN,NaN,NaN,0,NaN,373248,1.86624e-07

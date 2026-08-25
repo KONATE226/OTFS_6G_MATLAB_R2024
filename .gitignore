@@ -1,0 +1,47 @@
+# ============================================================
+#  .gitignore — OTFS_6G_MATLAB_R2024
+# ============================================================
+
+# --- MATLAB : fichiers temporaires ---------------------------
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+*.slxc
+
+# --- Sorties de nouvelles campagnes --------------------------
+# Les 9 CSV et les figures de la campagne publiee sont versionnes
+# explicitement (voir README §7.1). Tout le reste est ignore.
+results/mat/
+results/logs/
+results/tmp/
+results/csv/all_results_*.csv
+
+# --- Fichiers temporaires Microsoft Office -------------------
+~$*
+~WRL*.tmp
+*.tmp
+
+# --- Systemes d'exploitation ---------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# --- Editeurs / IDE ------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# --- Archives ------------------------------------------------
+*.zip
+*.rar
+*.7z
+
+# --- Documents personnels ------------------------------------
+*_prive/
+brouillons/

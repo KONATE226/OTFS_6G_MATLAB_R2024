@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: >-
+  OTFS_6G_MATLAB_R2024 — Évaluation des performances de la modulation OTFS
+  pour les communications 6G à forte mobilité
+message: >-
+  Si vous utilisez ce code ou ces données, merci de citer
+  le mémoire de Master associé.
+type: software
+authors:
+  - family-names: KONATE
+    given-names: Abdoul Kayoum
+    affiliation: >-
+      Laboratoire LAMI, UFR-SEA,
+      Université Joseph KI-ZERBO, Ouagadougou, Burkina Faso
+repository-code: 'https://github.com/KONATE226/OTFS_6G_MATLAB_R2024'
+abstract: >-
+  Simulateur Monte Carlo d'une chaîne MC-OTFS comparée à l'OFDM
+  et au SC-FDE en canal EVA 3GPP, pour des vitesses de 30 à
+  27 000 km/h. Détection LMMSE sous hypothèse de CSI parfaite,
+  sans codage correcteur d'erreurs. Neuf scénarios de simulation,
+  données brutes CSV et figures entièrement reproductibles.
+keywords:
+  - OTFS
+  - 6G
+  - delay-Doppler
+  - haute mobilité
+  - LMMSE
+  - MATLAB
+  - reproductibilité
+license: MIT
+version: 1.0.0
+date-released: '2026-07-22'
