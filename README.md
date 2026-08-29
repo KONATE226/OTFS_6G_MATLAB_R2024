@@ -39,7 +39,7 @@ Master associé, sans aucune donnée externe.
 | **Établissement** | UFR-SEA, Université Joseph KI-ZERBO (UJKZ), Ouagadougou, Burkina Faso |
 | **Laboratoire** | LAMI |
 | **Directeur de mémoire** | Dr KOURAOGO Pegdwindé Justin |
-| **Collaborateur scientifique** | Dr GUEL Désiré |
+| **Codirecteur de mémoire** | Dr GUEL Désiré |
 | **Année académique** | 2025–2026 |
 
 ---
